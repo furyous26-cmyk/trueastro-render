@@ -1,0 +1,425 @@
+[
+  {
+    "name": "São Paulo",
+    "region": "São Paulo",
+    "country": "Brasil",
+    "lat": -23.55052,
+    "lon": -46.633308,
+    "timezone": "America/Sao_Paulo",
+    "utcOffset": -3
+  },
+  {
+    "name": "Rio de Janeiro",
+    "region": "Rio de Janeiro",
+    "country": "Brasil",
+    "lat": -22.906847,
+    "lon": -43.172897,
+    "timezone": "America/Sao_Paulo",
+    "utcOffset": -3
+  },
+  {
+    "name": "Curitiba",
+    "region": "Paraná",
+    "country": "Brasil",
+    "lat": -25.428954,
+    "lon": -49.267137,
+    "timezone": "America/Sao_Paulo",
+    "utcOffset": -3
+  },
+  {
+    "name": "Brasília",
+    "region": "Distrito Federal",
+    "country": "Brasil",
+    "lat": -15.793889,
+    "lon": -47.882778,
+    "timezone": "America/Sao_Paulo",
+    "utcOffset": -3
+  },
+  {
+    "name": "Salvador",
+    "region": "Bahia",
+    "country": "Brasil",
+    "lat": -12.977749,
+    "lon": -38.50163,
+    "timezone": "America/Bahia",
+    "utcOffset": -3
+  },
+  {
+    "name": "Fortaleza",
+    "region": "Ceará",
+    "country": "Brasil",
+    "lat": -3.731862,
+    "lon": -38.52667,
+    "timezone": "America/Fortaleza",
+    "utcOffset": -3
+  },
+  {
+    "name": "Recife",
+    "region": "Pernambuco",
+    "country": "Brasil",
+    "lat": -8.047562,
+    "lon": -34.877,
+    "timezone": "America/Recife",
+    "utcOffset": -3
+  },
+  {
+    "name": "Manaus",
+    "region": "Amazonas",
+    "country": "Brasil",
+    "lat": -3.119028,
+    "lon": -60.021731,
+    "timezone": "America/Manaus",
+    "utcOffset": -4
+  },
+  {
+    "name": "Belém",
+    "region": "Pará",
+    "country": "Brasil",
+    "lat": -1.455833,
+    "lon": -48.503887,
+    "timezone": "America/Belem",
+    "utcOffset": -3
+  },
+  {
+    "name": "Porto Alegre",
+    "region": "Rio Grande do Sul",
+    "country": "Brasil",
+    "lat": -30.034647,
+    "lon": -51.217658,
+    "timezone": "America/Sao_Paulo",
+    "utcOffset": -3
+  },
+  {
+    "name": "Belo Horizonte",
+    "region": "Minas Gerais",
+    "country": "Brasil",
+    "lat": -19.916681,
+    "lon": -43.934493,
+    "timezone": "America/Sao_Paulo",
+    "utcOffset": -3
+  },
+  {
+    "name": "Florianópolis",
+    "region": "Santa Catarina",
+    "country": "Brasil",
+    "lat": -27.59487,
+    "lon": -48.54822,
+    "timezone": "America/Sao_Paulo",
+    "utcOffset": -3
+  },
+  {
+    "name": "Goiânia",
+    "region": "Goiás",
+    "country": "Brasil",
+    "lat": -16.686891,
+    "lon": -49.264794,
+    "timezone": "America/Sao_Paulo",
+    "utcOffset": -3
+  },
+  {
+    "name": "New York City",
+    "region": "New York",
+    "country": "United States",
+    "lat": 40.712728,
+    "lon": -74.006015,
+    "timezone": "America/New_York",
+    "utcOffset": -5
+  },
+  {
+    "name": "Los Angeles",
+    "region": "California",
+    "country": "United States",
+    "lat": 34.052234,
+    "lon": -118.243685,
+    "timezone": "America/Los_Angeles",
+    "utcOffset": -8
+  },
+  {
+    "name": "Chicago",
+    "region": "Illinois",
+    "country": "United States",
+    "lat": 41.878114,
+    "lon": -87.629798,
+    "timezone": "America/Chicago",
+    "utcOffset": -6
+  },
+  {
+    "name": "Miami",
+    "region": "Florida",
+    "country": "United States",
+    "lat": 25.76168,
+    "lon": -80.19179,
+    "timezone": "America/New_York",
+    "utcOffset": -5
+  },
+  {
+    "name": "London",
+    "region": "England",
+    "country": "United Kingdom",
+    "lat": 51.507218,
+    "lon": -0.127586,
+    "timezone": "Europe/London",
+    "utcOffset": 0
+  },
+  {
+    "name": "Paris",
+    "region": "Île-de-France",
+    "country": "France",
+    "lat": 48.856614,
+    "lon": 2.352222,
+    "timezone": "Europe/Paris",
+    "utcOffset": 1
+  },
+  {
+    "name": "Berlin",
+    "region": "Berlin",
+    "country": "Germany",
+    "lat": 52.520008,
+    "lon": 13.404954,
+    "timezone": "Europe/Berlin",
+    "utcOffset": 1
+  },
+  {
+    "name": "Rome",
+    "region": "Lazio",
+    "country": "Italy",
+    "lat": 41.902782,
+    "lon": 12.496366,
+    "timezone": "Europe/Rome",
+    "utcOffset": 1
+  },
+  {
+    "name": "Madrid",
+    "region": "Madrid",
+    "country": "Spain",
+    "lat": 40.416775,
+    "lon": -3.70379,
+    "timezone": "Europe/Madrid",
+    "utcOffset": 1
+  },
+  {
+    "name": "Lisbon",
+    "region": "Lisboa",
+    "country": "Portugal",
+    "lat": 38.722252,
+    "lon": -9.139337,
+    "timezone": "Europe/Lisbon",
+    "utcOffset": 0
+  },
+  {
+    "name": "Tokyo",
+    "region": "Tokyo",
+    "country": "Japan",
+    "lat": 35.676422,
+    "lon": 139.650027,
+    "timezone": "Asia/Tokyo",
+    "utcOffset": 9
+  },
+  {
+    "name": "Beijing",
+    "region": "Beijing",
+    "country": "China",
+    "lat": 39.904202,
+    "lon": 116.407394,
+    "timezone": "Asia/Shanghai",
+    "utcOffset": 8
+  },
+  {
+    "name": "Shanghai",
+    "region": "Shanghai",
+    "country": "China",
+    "lat": 31.230391,
+    "lon": 121.473701,
+    "timezone": "Asia/Shanghai",
+    "utcOffset": 8
+  },
+  {
+    "name": "Seoul",
+    "region": "Seoul",
+    "country": "South Korea",
+    "lat": 37.566535,
+    "lon": 126.977969,
+    "timezone": "Asia/Seoul",
+    "utcOffset": 9
+  },
+  {
+    "name": "Sydney",
+    "region": "New South Wales",
+    "country": "Australia",
+    "lat": -33.86882,
+    "lon": 151.209296,
+    "timezone": "Australia/Sydney",
+    "utcOffset": 10
+  },
+  {
+    "name": "Melbourne",
+    "region": "Victoria",
+    "country": "Australia",
+    "lat": -37.813628,
+    "lon": 144.963058,
+    "timezone": "Australia/Melbourne",
+    "utcOffset": 10
+  },
+  {
+    "name": "Toronto",
+    "region": "Ontario",
+    "country": "Canada",
+    "lat": 43.653226,
+    "lon": -79.383184,
+    "timezone": "America/Toronto",
+    "utcOffset": -5
+  },
+  {
+    "name": "Vancouver",
+    "region": "British Columbia",
+    "country": "Canada",
+    "lat": 49.282729,
+    "lon": -123.120738,
+    "timezone": "America/Vancouver",
+    "utcOffset": -8
+  },
+  {
+    "name": "Mexico City",
+    "region": "Ciudad de México",
+    "country": "Mexico",
+    "lat": 19.432608,
+    "lon": -99.133209,
+    "timezone": "America/Mexico_City",
+    "utcOffset": -6
+  },
+  {
+    "name": "Buenos Aires",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "lat": -34.603722,
+    "lon": -58.381592,
+    "timezone": "America/Argentina/Buenos_Aires",
+    "utcOffset": -3
+  },
+  {
+    "name": "Santiago",
+    "region": "Región Metropolitana",
+    "country": "Chile",
+    "lat": -33.44889,
+    "lon": -70.669265,
+    "timezone": "America/Santiago",
+    "utcOffset": -4
+  },
+  {
+    "name": "Lima",
+    "region": "Lima",
+    "country": "Peru",
+    "lat": -12.046374,
+    "lon": -77.042793,
+    "timezone": "America/Lima",
+    "utcOffset": -5
+  },
+  {
+    "name": "Bogotá",
+    "region": "Bogotá",
+    "country": "Colombia",
+    "lat": 4.711,
+    "lon": -74.0721,
+    "timezone": "America/Bogota",
+    "utcOffset": -5
+  },
+  {
+    "name": "Cairo",
+    "region": "Cairo",
+    "country": "Egypt",
+    "lat": 30.04442,
+    "lon": 31.235712,
+    "timezone": "Africa/Cairo",
+    "utcOffset": 2
+  },
+  {
+    "name": "Johannesburg",
+    "region": "Gauteng",
+    "country": "South Africa",
+    "lat": -26.204103,
+    "lon": 28.047305,
+    "timezone": "Africa/Johannesburg",
+    "utcOffset": 2
+  },
+  {
+    "name": "Dubai",
+    "region": "Dubai",
+    "country": "United Arab Emirates",
+    "lat": 25.204849,
+    "lon": 55.270783,
+    "timezone": "Asia/Dubai",
+    "utcOffset": 4
+  },
+  {
+    "name": "Moscow",
+    "region": "Moscow",
+    "country": "Russia",
+    "lat": 55.755826,
+    "lon": 37.6173,
+    "timezone": "Europe/Moscow",
+    "utcOffset": 3
+  },
+  {
+    "name": "Istanbul",
+    "region": "Istanbul",
+    "country": "Turkey",
+    "lat": 41.008238,
+    "lon": 28.978359,
+    "timezone": "Europe/Istanbul",
+    "utcOffset": 3
+  },
+  {
+    "name": "Jerusalem",
+    "region": "Jerusalem",
+    "country": "Israel",
+    "lat": 31.768319,
+    "lon": 35.21371,
+    "timezone": "Asia/Jerusalem",
+    "utcOffset": 2
+  },
+  {
+    "name": "Bethlehem",
+    "region": "West Bank",
+    "country": "Palestinian Territories",
+    "lat": 31.705791,
+    "lon": 35.200657,
+    "timezone": "Asia/Hebron",
+    "utcOffset": 2
+  },
+  {
+    "name": "Belém/Bethlehem",
+    "region": "West Bank",
+    "country": "Palestinian Territories",
+    "lat": 31.705791,
+    "lon": 35.200657,
+    "timezone": "Asia/Hebron",
+    "utcOffset": 2
+  },
+  {
+    "name": "Mecca",
+    "region": "Makkah",
+    "country": "Saudi Arabia",
+    "lat": 21.389082,
+    "lon": 39.857912,
+    "timezone": "Asia/Riyadh",
+    "utcOffset": 3
+  },
+  {
+    "name": "Delhi",
+    "region": "Delhi",
+    "country": "India",
+    "lat": 28.613939,
+    "lon": 77.209021,
+    "timezone": "Asia/Kolkata",
+    "utcOffset": 5.5
+  },
+  {
+    "name": "Mumbai",
+    "region": "Maharashtra",
+    "country": "India",
+    "lat": 19.075984,
+    "lon": 72.877656,
+    "timezone": "Asia/Kolkata",
+    "utcOffset": 5.5
+  }
+]
